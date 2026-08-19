@@ -1,6 +1,10 @@
+
+
 # bnt162b2
 
 Used [pvieito](https://github.com/pvieito)'s algorithm and tweaked the GC ratio, thanks to [practicalswift](https://github.com/practicalswift) for coming up with the idea to optimize for the Japanese wild mouse. Currently at 91.65% match to the original vaccine sequence.
+
+It reads a `codons.txt` file with the virus sequence on the first line and the vaccine sequence on the second line.
 
 ### Resources:
 
